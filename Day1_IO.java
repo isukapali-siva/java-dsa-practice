@@ -1,9 +1,11 @@
 import java.util.Scanner;
-import java.lang.IO;
+
+import static java.lang.IO.*;
 
 public class Day1_IO {
     public static void main(String[] args) {
-        IO.println("Hello and welcome!");
+        //if import statement is like import static java.lang.IO.* then no need to add IO.println i can use println
+        println("Hello and welcome!");
 
 //first will understand the Scanner then will go to latest IO class (introduced in latest java)
 
@@ -28,7 +30,7 @@ public class Day1_IO {
         var info = scanner.nextLine();
 
 
-        IO.println("name is " + name + " age is :" + age + " age second " + ageSecond + " info " + info + " float value " + floa);
+        println("name is " + name + " age is :" + age + " age second " + ageSecond + " info " + info + " float value " + floa);
 
 
         /**Same above code I will write with the help of IO class... if the input is System.in then IO is the modern way instead of Scanner
@@ -39,7 +41,7 @@ public class Day1_IO {
          */
         var nam = IO.readln("Enter your name: ");
         var ag = Integer.parseInt(IO.readln("Enter your age"));
-        IO.println("name is " + nam + " age is " + ag);
+        println("name is " + nam + " age is " + ag);
 
     }
 
