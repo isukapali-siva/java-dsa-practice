@@ -35,7 +35,7 @@ public class Day1_IO {
 
         /**Same above code I will write with the help of IO class... if the input is System.in then IO is the modern way instead of Scanner
          * Thumb rule:
-         * ✅Prefer readln() over Scanner For any CLI program in Java 25
+         * ✅Prefer readln() over S565665canner For any CLI program in Java 25
          * ✅Use Scanner(File) or Scanner(InputStream) for files.
          * ✅Use Scanner(String) → excellent for parsing CSV, space-separated data, or tokens.
          */
